@@ -1,23 +1,22 @@
-.container{
+.container {
     width: 400px;
+    max-width: 90%; /* allow container to shrink on smaller screens */
     margin: 5rem auto;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     background-color: azure;
-    padding:2rem;
+    padding: 2rem;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    background: #BBD2C5;  /* fallback for old browsers */
-background: -webkit-linear-gradient(to right, #536976, #BBD2C5);  /* Chrome 10-25, Safari 5.1-6 */
-background: linear-gradient(to right, #536976, #BBD2C5); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
-
-
-
+    background: #BBD2C5;  /* fallback */
+    background: -webkit-linear-gradient(to right, #536976, #BBD2C5);
+    background: linear-gradient(to right, #536976, #BBD2C5);
+    box-sizing: border-box; /* ensures padding doesn't overflow */
 }
 
-.inner-container{
+.inner-container {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -27,22 +26,24 @@ background: linear-gradient(to right, #536976, #BBD2C5); /* W3C, IE 10+/ Edge, F
     background-color: rgb(241, 239, 235);
     padding: 1rem;
     border-radius: 8px;
+    width: 100%; /* take full container width */
+    box-sizing: border-box;
 }
 
-h1{
+h1 {
     font-size: 2.5rem;
     margin-bottom: 2px;
     color: #333;
     text-align: center;
 }
 
-.paragraph{
+.paragraph {
     font-size: 1.2rem;
     color: #464444;
     text-align: center;
 }
 
-.activity{
+.activity {
     font-size: 1.5rem;
     margin: 1.5rem 0;
     color: #fff;
@@ -50,7 +51,7 @@ h1{
     text-align: center;
 }
 
-button{
+button {
     padding: 0.7rem 1.5rem;
     font-size: 1rem;
     color: #fff;
@@ -59,16 +60,54 @@ button{
     border-radius: 5px;
     cursor: pointer;
     transition: background-color 0.3s ease;
-   
 }
 
-button:hover{
+button:hover {
     background-color: #012e01;
 }
 
-.active{
-    background: #e65c00;  /* fallback for old browsers */
-    background: -webkit-linear-gradient(to right, #F9D423, #e65c00);  /* Chrome 10-25, Safari 5.1-6 */
-    background: linear-gradient(to right, #F9D423, #e65c00); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+.active {
+    background: #e65c00;  /* fallback */
+    background: -webkit-linear-gradient(to right, #F9D423, #e65c00);
+    background: linear-gradient(to right, #F9D423, #e65c00);
+}
 
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+    .paragraph {
+        font-size: 1rem;
+    }
+    .activity {
+        font-size: 1.3rem;
+    }
+    button {
+        padding: 0.6rem 1.2rem;
+        font-size: 0.9rem;
+    }
+    .container {
+        margin: 3rem auto;
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+    .paragraph {
+        font-size: 0.9rem;
+    }
+    .activity {
+        font-size: 1.1rem;
+    }
+    button {
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+    }
+    .container {
+        margin: 2rem auto;
+        padding: 1rem;
+    }
 }
