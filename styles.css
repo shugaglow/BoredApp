@@ -1,0 +1,74 @@
+.container{
+    width: 400px;
+    margin: 5rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: azure;
+    padding:2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background: #BBD2C5;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #536976, #BBD2C5);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #536976, #BBD2C5); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+
+
+}
+
+.inner-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    background-color: rgb(241, 239, 235);
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+h1{
+    font-size: 2.5rem;
+    margin-bottom: 2px;
+    color: #333;
+    text-align: center;
+}
+
+.paragraph{
+    font-size: 1.2rem;
+    color: #464444;
+    text-align: center;
+}
+
+.activity{
+    font-size: 1.5rem;
+    margin: 1.5rem 0;
+    color: #fff;
+    font-weight: bold;
+    text-align: center;
+}
+
+button{
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #031804;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+   
+}
+
+button:hover{
+    background-color: #012e01;
+}
+
+.active{
+    background: #e65c00;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #F9D423, #e65c00);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #F9D423, #e65c00); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
